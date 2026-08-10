@@ -1,0 +1,17 @@
+body {background: #EC0082 ; }
+
+#ContenedorFormulario {width: 1000px ;
+						height: 800px;
+						background: #FFE8F9 ;
+						margin: auto ;
+						padding-top: 50px}
+
+
+.Formulario {
+	
+	margin: auto; 
+    background: #D8BAEC;
+    width: 500px;
+    padding: 20px;
+    border: solid #7F0EB1;
+}

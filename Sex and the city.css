@@ -1,0 +1,519 @@
+
+* {margin: 0px ; 
+	padding: 0px ; }
+
+
+#ContenedorGeneral {width: 1300px ; 
+					height: 3500px;
+					background: #FF0080;
+					margin: auto ;}
+
+#Primeraseccion {width: 1300px ; 
+				height: 700px ; }
+
+
+#DivdelSlide {width: 1300px;
+				height: 700px;
+				margin: 0px auto;
+				overflow: hidden;}
+
+
+
+#DivdelSlide  ul
+				{list-style: none;
+				width: 3500px;
+				display: flex;
+				padding: 0;
+				margin: 0;
+				animation: slide 20s infinite alternate}
+
+#DivdelSlide li img {width: 1300px}
+
+@keyframes slide{
+
+0%{margin-left: 0px;}
+
+20%{margin-left: 0px;}
+
+25%{margin-left: -1300px;}
+
+45%{margin-left: -1300px;}
+
+50%{margin-left: -2600px;}
+
+70%{margin-left: -2600px;}
+
+75%{margin-left: -3900px;}
+
+100%{margin-left: -3900px;} }
+
+
+
+
+#primeraseccionlogo {width: 500px ; 
+					position: absolute ; 
+					left: 500px;
+					top: 245px}
+
+#primeraseccionloguito {width: 120px ; 
+						position: absolute ; 
+						left: 190px ; 
+						top: 15px}
+
+
+#Barradenav 	{width: 500px ;
+				height: 50px ;
+				border-radius: 50px ; 
+				background: #FFFFFF ;
+	
+				position: absolute ;
+				top: 20px ;
+				right: 150px ;
+
+				display: flex;
+				justify-content: center ; 
+				gap: 5px ; }
+
+				
+
+.botonbarranav {font-family: Elegant DEMO ;
+				font-size: 35px ;
+				justify-content: space-evenly ;
+				padding: 5px ; 
+				text-decoration: none;
+				color: inherit ;}
+
+
+
+#Bigtittle {width: 580px ;
+				height: 70px ;
+				border-radius: 50px ; 
+				background: #FFFFFF ;
+	
+				position: absolute ; 
+				top: 445px ;
+				left: 500px }
+
+
+.themost 	{font-family: against ;
+			font-size: 40px ;
+			position: absolute ; 
+			top: 5px ;
+			left: 45px }
+
+.fabulous {font-family: against ;
+			font-size: 40px ; 
+			color: #E80175 ; 
+			
+			position: absolute ; 
+				top: 5px ;
+				left: 320px ; }
+
+
+#Smalltitle  {width: 250px ;
+				height: 40px ;
+				border-radius: 50px ; 
+				background: #FFFFFF ;
+	
+				position: absolute ; 
+				top: 500px ;
+				left: 800px }
+
+.tvshow			{font-family: Elegant DEMO ;
+				font-size: 45px ; 
+	
+				position: absolute ; 
+				top: -5px ;
+				left: 58px ; }
+
+
+#SegundaSeccion {width: 1300px ; 
+				height: 800px ;
+				background: #FFFFFF ; }
+
+
+.Titulosegundaseccion {font-family: against ;
+						font-size: 40px ; 
+						text-align: center ; }
+
+
+
+.fiss {width: 300px ; 
+		height: 350px ;
+	
+		position: absolute ;
+		left: 200px ; 
+
+		transition: transform 1s ; }
+
+
+.fiss:hover {transform: scale(1.2)}
+
+
+.siss {width: 300px ; 
+		height: 350px ;
+	
+		position: absolute ;
+		left: 600px ;
+	
+		transition: transform 1s ; }
+
+.siss:hover {transform: scale(1.2)}
+
+
+.tiss {width: 300px ; 
+		height: 350px ;
+	
+		position: absolute ;
+		left: 1000px ;
+
+		transition: transform 1s ; }
+
+
+.tiss:hover {transform: scale(1.2)}
+
+.MrBigTittle {font-family: against ;
+			font-size: 40px ;
+	
+			position: absolute ; 
+			top: 1370px ; 
+			left: 250px}
+
+.AidanTittle {font-family: against ;
+			font-size: 40px ;
+	
+			position: absolute ; 
+			top: 1370px ; 
+			left: 600px}
+
+.BurgerTittle {font-family: against ;
+			font-size: 40px ;
+	
+			position: absolute ; 
+			top: 1370px ; 
+			left: 1000px}
+
+
+
+.MrBigInfo {font-family: Coolvetica Regular ;
+			font-size: 20px ;
+			width: 300px ;
+			text-align: justify;
+	
+			position: absolute ; 
+			top: 1430px ; 
+			left: 200px ;}
+
+.AidanInfo {font-family: Coolvetica Regular ;
+			font-size: 20px ;
+			width: 300px ;
+			text-align: justify;
+	
+			position: absolute ; 
+			top: 1430px ; 
+			left: 600px ;}
+
+.BurgerInfo {font-family: Coolvetica Regular ;
+			font-size: 20px ;
+			width: 300px ;
+			text-align: justify;
+	
+			position: absolute ; 
+			top: 1430px ; 
+			left: 1000px ;}
+
+		
+
+
+
+.SneakPeek {font-family: Elegant DEMO ;
+			font-size: 20px ;
+			background: #E80175 ; 
+			width: 100px ; 
+			text-align: center ;
+			color:#FFFFFF ;
+
+			position: absolute ; 
+			top: 1545px}	
+
+.SneakPeek a {
+    text-decoration: none;
+    color: inherit;}
+
+
+#SneakPeek1 {left: 300px}
+
+#SneakPeek2 {left: 700px}
+
+#SneakPeek3 {left: 1100px}
+		
+	
+
+#TerceraSeccion  {width: 1300px ; 
+				height: 700px ;
+				background: #000000 ; }
+
+#TTS {font-family: against ;
+			font-size: 30px ;
+			background: #FFFFFF ;
+			border-radius: 50px ;
+			width: 500px ; 
+			height: 50px ;
+			text-align: center ;
+			padding: 15px ; 
+	
+	
+			position: absolute ; 
+			top: 1720px ;
+			left: 120px ; 
+
+
+			transition: transform 1s }
+
+
+#TTS:hover {transform:skewX(15deg) }
+
+
+#MTTS {font-family: Elegant DEMO ;
+			font-size: 45px ; 
+			background: #FFFFFF ;
+			border-radius: 50px ;
+			width: 200px ; 
+			height: 60px ;
+			text-align: center ;
+			color: #E80175 ; 
+	
+	
+			position: absolute ; 
+			top: 1780px; 
+			left: 430px ;
+
+
+			transition: transform 1s ;}
+
+#MTTS:hover {transform: skewX(15deg)}
+			
+			
+#ITS 		{font-family: Coolvetica Regular ;
+			font-size: 28px ;
+			width: 500px ;
+			color: #FFFFFF ;
+			text-align: justify;
+	
+			position: absolute ; 
+			top: 1860px ; 
+			left: 140px ;}
+
+#SITS  		{font-family: Coolvetica Regular ;
+			font-size: 28px ;
+			width: 500px ;
+			color: #FFFFFF ;
+			text-align: justify;
+	
+			position: absolute ; 
+			top: 2150px ; 
+			left: 150px ;}
+
+#ULITS {font-family: Coolvetica Regular ;
+			font-size: 28px ;
+			width: 500px ;
+			color: #FFFFFF ;
+			text-align: justify;
+	
+			position: absolute ; 
+			top: 2190px ; 
+			left: 190px ;}
+
+#IMTS { width: 500px ;
+		height: 600px ;
+	
+		position: absolute ;
+		top: 1720px ;
+		left: 800px ;
+
+		transition: transform 1s}
+	
+
+
+#IMTS:hover {transform: rotate(360deg)}
+
+#CuartaSeccion {width: 1300px ; 
+				height: 820px ;
+				background: #FFFFFF;}
+
+#CSI {width: 650px ;
+		height: 800px ;}
+
+.TCSI	{font-family: against ;
+			font-size: 30px ;
+			background: #000000 ;
+			border-radius: 50px ;
+			width: 300px ; 
+			height: 40px ;
+			text-align: center ;
+			padding: 15px ; 
+			color: #FFFFFF ;
+	
+	
+			position: absolute ; 
+			top: 2500px ;
+			left: 250px ; 
+
+			transition: transform 2s}
+
+
+.TCSI:hover {transform: rotate(360deg)}
+
+
+.SSCI	{font-family: Elegant DEMO ;
+			font-size: 20px ;
+	
+			position: absolute ; 
+			top: 2600px ;
+			left: 160px ; }
+
+.PISCI {font-family: Coolvetica Regular ;
+			font-size: 20px ;
+			width: 580px ;
+			text-align: justify ;
+
+			position: absolute ;
+			top: 2640px ; 
+			left: 150px; } 
+
+.SSSCI {font-family: Elegant DEMO ;
+			font-size: 20px ;
+	
+			position: absolute ; 
+			top: 2780px ;
+			left: 160px ; }
+
+.SISCI {font-family: Coolvetica Regular ;
+			font-size: 20px ;
+			width: 580px ;
+			text-align: justify ;
+
+			position: absolute ;
+			top: 2820px ; 
+			left: 150px; } 
+
+
+
+#CSD {width: 650px ;
+		height: 800px ;}
+
+.TCSD {font-family: against ;
+			font-size: 30px ;
+			background: #000000 ;
+			border-radius: 50px ;
+			width: 300px ; 
+			height: 40px ;
+			text-align: center ;
+			padding: 15px ; 
+			color: #FFFFFF ;
+	
+	
+			position: absolute ; 
+			top: 2500px ;
+			left: 900px ;
+
+			transition: transform 2s}
+
+
+.TCSD:hover {transform: rotate(360deg)}
+
+
+	
+.SSCD {font-family: Elegant DEMO ;
+			font-size: 20px ;
+	
+			position: absolute ; 
+			top: 2600px ;
+			left: 820px ; }
+
+.PISCD	{font-family: Coolvetica Regular ;
+			font-size: 20px ;
+			width: 500px ;
+			text-align: justify ;
+
+			position: absolute ;
+			top: 2640px ; 
+			left: 820px; } 
+
+
+.SSSCD  {font-family: Elegant DEMO ;
+			font-size: 20px ;
+	
+			position: absolute ; 
+			top: 2780px ;
+			left: 820px ; }
+
+.SISCD  {font-family: Coolvetica Regular ;
+			font-size: 20px ;
+			width: 500px ;
+			text-align: justify ;
+
+			position: absolute ;
+			top: 2820px ; 
+			left: 820px; } 
+
+
+
+#Aside {width: 1300px ; 
+		height: 500px ;
+
+		position: absolute ;
+		top: 3000px ;}
+
+#Publicidad {width: 1000px ; 
+			height: 250px ;
+
+			display: block ;
+			margin: auto ; }
+
+
+#Footer {width: 1300px ; 
+			height: 230px ;
+			background: #000000 }
+
+#Footertexto1 {font-family: against ;
+				font-size: 15px ;
+				color: #F20074 ;
+
+				position: absolute;
+				top: 3400px ;
+				left: 200px ;}
+
+#Footertextito1 {font-family:Elegant DEMO ; 
+				color: #FFFFFF ; 
+				font-size: 30px ; 
+				
+				position: absolute ; 
+				top: 3430px ; 
+				left: 170px}
+
+#Footertexto2 {font-family: against ;
+				font-size: 15px ;
+				color: #F20074 ;
+
+				position: absolute;
+				top: 3400px ;
+				left: 1050px ;}
+
+#Footertextito2 {font-family:Elegant DEMO ; 
+				color: #FFFFFF ; 
+				font-size: 30px ; 
+				
+				position: absolute ; 
+				top: 3430px ; 
+				left: 1050px}
+
+
+#Imagenfooter {width: 400px ;
+				height: 150px ; 
+
+				position: absolute ; 
+				top: 3370px ; 
+				left: 505px}
+
+

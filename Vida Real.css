@@ -1,0 +1,283 @@
+
+* {margin: 0px ; 
+	padding: 0px ; }
+
+#ContenedorGeneral2 {background: #A60064 ;
+					width: 1300px ; 
+					height: 3000px;
+					margin: auto ;}
+
+#Barradenav 	{width: 500px ;
+				height: 50px ;
+				border-radius: 50px ; 
+				background: #FFFFFF ;
+	
+				position: absolute ;
+				top: 50px ;
+				right: 150px ;
+
+				display: flex;
+				justify-content: center ; 
+				gap: 5px ; }
+
+				
+
+.botonbarranav {font-family: Elegant DEMO ;
+				font-size: 35px ;
+				justify-content: space-evenly ;
+				padding: 5px ;
+				text-decoration: none;
+				color: inherit ;}
+
+
+
+#FirstSection  {width: 1300px ;
+				height: 1000px ;
+				background: #A60064 ;}
+
+.TítuloGeneral {background: #FFFFFF ;
+				border-radius: 50px ; 
+				font-family: against ;
+				font-size: 30px ;
+				text-align: center ;
+
+				width: 800px ; 
+			
+				position: absolute ; 
+				top: 180px ; 
+				left: 380px}
+
+
+.Primeralínea {height: 10px ; 
+				background: #FFFFFF ; 
+	
+				margin-top: 120px}
+
+
+.TítuloGeneral2 {background: #FFFFFF ;
+				border-radius: 50px ; 
+				font-family: Elegant Demo ;
+				font-size: 50px ;
+				text-align: center ;
+
+				width: 400px ; 
+			
+				position: absolute ; 
+				top: 780px ; 
+				left: 580px}
+
+
+#DivdelSlide
+
+img{width: 700px;}
+
+#DivdelSlide {width: 700px;
+				margin: auto ; 
+				margin-top: -950px ; 
+				overflow: hidden;}
+
+#DivdelSlide  ul
+				{list-style: none;
+				width: 2800px;
+				display: flex;
+				padding: 0;
+				margin: 0;
+				animation: slide 20s infinite alternate ; 
+				margin-top: 50px}
+
+
+li img {width: 700px ;
+	height: 400px}
+
+
+@keyframes slide{
+
+0%{margin-left: 0px;}
+
+20%{margin-left: 0px;}
+
+25%{margin-left: -700px;}
+
+45%{margin-left: -700px;}
+
+50%{margin-left: -1400px;}
+
+70%{margin-left: -1400px;}
+
+75%{margin-left: -2100px;}
+
+100%{margin-left: -2100px;} }
+
+
+
+
+
+
+#SecondSection {width: 1300px ; 
+				height: 740px ;
+				background: #FEDBF0 ;
+
+				margin: auto ;
+				display: flex ; 
+				align-content: center ;
+				justify-content: center ;
+
+				position: absolute ;
+				top: 900px}
+
+.Caja {width: 700px ; 
+		height: 740px ;
+		background: #FEDBF0 ; 
+
+		margin: auto ; 
+		display: flex ; 
+		align-content: center ;
+		justify-content: center ;}
+
+iframe { display: block; 
+		margin: auto}
+
+.Segundalínea {height: 15px ; 
+				width: 1300px ; 
+				background: #FFFFFF ; 
+				border: none ;
+	
+				position: absolute;
+				top: 65px ; }
+
+.SegundoTítuloGeneral {background: #FFFFFF ;
+				border-radius: 50px ; 
+				font-family: against ;
+				font-size: 30px ;
+				text-align: center ;
+
+				width: 800px ; 
+			
+				position: absolute ; 
+				top: 50px ; 
+				left: 250px}
+
+
+
+#ThirdSection	{width: 1300px ; 
+				height: 740px ;
+
+				margin: auto ;
+				display: flex ; 
+				align-content: center ;
+				justify-content: center ;
+
+				position: absolute ;
+				top: 1650px}
+
+
+ 
+.TerceraLínea {height: 15px ; 
+				width: 1300px ; 
+				background: #FFFFFF ; 
+				border: none ;
+	
+				position: absolute;
+				top: 65px ; }
+
+
+
+.TercerTítuloGeneral {background: #FFFFFF ;
+				border-radius: 50px ; 
+				font-family: against ;
+				font-size: 30px ;
+				text-align: center ;
+
+				width: 800px ; 
+			
+				position: absolute ; 
+				top: 50px ; 
+				left: 250px}
+
+#DivdelSlide2
+
+img{width: 700px;}
+
+#DivdelSlide2 {width: 700px;
+				margin: auto ; 
+				margin-top: 25px ; 
+				overflow: hidden;}
+
+#DivdelSlide2  ul
+				{list-style: none;
+				width: 2800px;
+				display: flex;
+				padding: 0;
+				margin: 0;
+				animation: slide 20s infinite alternate ; 
+				margin-top: 50px}
+
+
+li img {width: 700px ;
+	height: 400px ; 
+	margin-top: 50px ; }
+
+
+@keyframes slide{
+
+0%{margin-left: 0px;}
+
+20%{margin-left: 0px;}
+
+25%{margin-left: -700px;}
+
+45%{margin-left: -700px;}
+
+50%{margin-left: -1400px;}
+
+70%{margin-left: -1400px;}
+
+75%{margin-left: -2100px;}
+
+100%{margin-left: -2100px;} }
+
+
+.Form {background: #FAE0F1 ;
+				border-radius: 50px ; 
+				font-family: Elegant Demo ;
+				font-size: 50px ;
+				text-align: center ;
+
+				width: 800px ; 
+			
+				position: absolute ; 
+				top: 600px ; 
+				left: 250px ; 
+
+				transition: transform 1s ; }
+
+.Form:hover {transform: scale(1.2)}
+
+.Form a {text-decoration: none ;
+		color: inherit ; }
+
+
+.Música 
+			{background:#FFFFFF ;
+				border-radius: 50px ; 
+				font-family: Elegant Demo ;
+				font-size: 50px ;
+				text-align: center ;
+
+				width: 1300px ; 
+			
+				position: absolute ; 
+				top: 800px ; 
+				left: 0px ; 
+
+				transition: transform 1s ; }
+
+.Música:hover {transform: scale(1.2)}
+
+
+
+.Musiquita {position: absolute ;
+				top: 900px}
+
+		
+		
